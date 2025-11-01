@@ -14,4 +14,4 @@ will display zero as lower and upper limits.
 
 ## Final application
 
-<img src="./assets/screenshot.jpg" alt="App UI" width="400"/>
+<img src="./assets/Screenshot.jpg" alt="App UI" width="400"/>
